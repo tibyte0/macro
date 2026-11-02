@@ -1,8 +1,3 @@
 {
-    "users": {
-        "admin": {
-            "password": "12345",
-            "permission": "*"
-        }
-    }
+    "users": {}
 }
