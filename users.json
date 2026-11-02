@@ -1,3 +1,9 @@
 {
-    "users": {}
+    "users": {
+        "admin": {
+            "password": "111",
+            "permission": "*",
+            "allowed_modules": ["Simple", "Crystal", "Sword", "Mace"]
+        }
+    }
 }
