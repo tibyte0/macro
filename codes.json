@@ -1,0 +1,14 @@
+{
+    "codes": {
+        "GOLDEN-VIP-2026": {
+            "max_uses": 2,
+            "used_count": 0,
+            "hwids": []
+        },
+        "BYT7-PRO-KEY": {
+            "max_uses": 2,
+            "used_count": 0,
+            "hwids": []
+        }
+    }
+}
