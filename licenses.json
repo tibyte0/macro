@@ -1,10 +1,11 @@
 {
   "keys": {
     "RWNWT-GV7QH": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 2"
+      "note": "Key 2",
+      "last_seen": "2026-12-11 12:54:01"
     },
     "KMDNM-HTH4W": {
       "active": false,
