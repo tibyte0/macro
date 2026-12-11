@@ -4,7 +4,9 @@
       "hwid": "",
       "banned": false,
       "expires": "",
-      "note": "Key 1"
+      "note": "Key 1",
+      "active": true,
+      "last_seen": "2026-12-11 12:47:14"
     },
     "RWNWT-GV7QH": {
       "hwid": "",
