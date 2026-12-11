@@ -8,10 +8,11 @@
       "last_seen": "2026-12-11 12:54:01"
     },
     "KMDNM-HTH4W": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 3"
+      "note": "Key 3",
+      "last_seen": "2026-12-11 13:01:39"
     },
     "4JKZ3-MWMYU": {
       "active": false,
