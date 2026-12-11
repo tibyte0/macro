@@ -15,10 +15,11 @@
       "last_seen": "2026-12-11 13:01:39"
     },
     "4JKZ3-MWMYU": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 4"
+      "note": "Key 4",
+      "last_seen": "2026-12-11 13:06:51"
     },
     "29FFU-9M2PS": {
       "active": false,
