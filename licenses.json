@@ -22,10 +22,11 @@
       "last_seen": "2026-12-11 13:06:51"
     },
     "29FFU-9M2PS": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 5"
+      "note": "Key 5",
+      "last_seen": "2026-12-14 13:57:12"
     },
     "MBTVW-A2TXX": {
       "active": false,
