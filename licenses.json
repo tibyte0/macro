@@ -29,10 +29,11 @@
       "last_seen": "2026-12-14 13:57:12"
     },
     "MBTVW-A2TXX": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 6"
+      "note": "Key 6",
+      "last_seen": "2026-12-15 17:37:57"
     },
     "Z6C6U-WKBL6": {
       "active": false,
