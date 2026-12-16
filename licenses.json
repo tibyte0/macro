@@ -1,1 +1,50 @@
 
+{
+  "keys": {
+    "TIBYTE-DEMO-2026": {
+      "app": "all",
+      "active": false,
+      "banned": false,
+      "expires": "2027-12-31 23:59:59",
+      "owner": "Tim",
+      "hwid": "",
+      "pc": "",
+      "last_seen": ""
+    },
+    "GEMI-TEST-0001": {
+      "app": "gemini",
+      "active": false,
+      "banned": false,
+      "expires": "2027-06-30 23:59:59",
+      "owner": "TestUser",
+      "hwid": "",
+      "pc": "",
+      "last_seen": ""
+    }
+  },
+  "trial": {
+    "code": "PROBE5",
+    "enabled": true,
+    "max_uses": 5,
+    "users": {}
+  },
+  "bot_config": {
+    "activity_type": "watching",
+    "activity_text": "TiByte Suite • Lizenzen",
+    "channels": {
+      "login": {
+        "channel_id": 0,
+        "ping": ""
+      },
+      "conflict": {
+        "channel_id": 0,
+        "ping": "@here"
+      },
+      "trial": {
+        "channel_id": 0,
+        "ping": ""
+      }
+    }
+  },
+  "events": []
+}
