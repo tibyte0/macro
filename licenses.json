@@ -2,8 +2,8 @@
   "keys": {
     "GEMI-TEST-0001": {
       "app": "gemini",
-      "active": true,
-      "banned": false,
+      "active": false,
+      "banned": true,
       "expires": "2027-06-30 23:59:59",
       "owner": "TestUser",
       "hwid": "B4B8DA66D2E6BB19",
