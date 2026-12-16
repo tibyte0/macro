@@ -173,7 +173,7 @@
       "hwid": "B4B8DA66D2E6BB19",
       "time": "2026-12-16 22:33:05",
       "detail": "Nutzung 4/5",
-      "notified": false
+      "notified": true
     },
     {
       "id": "82e16099",
@@ -184,7 +184,7 @@
       "hwid": "B4B8DA66D2E6BB19",
       "time": "2026-12-16 22:33:12",
       "detail": "Nutzung 5/5",
-      "notified": false
+      "notified": true
     }
   ]
 }
