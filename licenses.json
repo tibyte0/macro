@@ -195,7 +195,7 @@
       "hwid": "B4B8DA66D2E6BB19",
       "time": "2026-12-16 22:33:17",
       "detail": "Limit erreicht (5/5) – blockiert",
-      "notified": false
+      "notified": true
     }
   ]
 }
