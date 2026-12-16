@@ -55,7 +55,18 @@
     "code": "PROBE5",
     "enabled": true,
     "max_uses": 5,
-    "users": {}
+    "users": {
+      "B4B8DA66D2E6BB19": {
+        "pc": "DESKTOP-33AQ5NF (Byte)",
+        "uses": 1,
+        "unlocked": false,
+        "apps_used": [
+          "suite"
+        ],
+        "first_seen": "2026-12-16 22:32:44",
+        "last_seen": "2026-12-16 22:32:44"
+      }
+    }
   },
   "bot_config": {
     "activity_type": "watching",
@@ -119,6 +130,17 @@
       "time": "2026-12-16 22:30:14",
       "detail": "Besitzer: User",
       "notified": true
+    },
+    {
+      "id": "6c523f8d",
+      "type": "trial",
+      "key": "PROBE5",
+      "app": "suite",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "hwid": "B4B8DA66D2E6BB19",
+      "time": "2026-12-16 22:32:44",
+      "detail": "Nutzung 1/5",
+      "notified": false
     }
   ]
 }
