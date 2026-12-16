@@ -2,13 +2,13 @@
   "keys": {
     "GEMI-TEST-0001": {
       "app": "gemini",
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "2027-06-30 23:59:59",
       "owner": "TestUser",
-      "hwid": "",
-      "pc": "",
-      "last_seen": ""
+      "hwid": "B4B8DA66D2E6BB19",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "last_seen": "2026-12-16 22:36:24"
     },
     "VSCO-G3VQ-4YYP": {
       "app": "vscode",
@@ -177,6 +177,17 @@
       "time": "2026-12-16 22:35:22",
       "detail": "Besitzer: *",
       "notified": true
+    },
+    {
+      "id": "65c90a42",
+      "type": "login",
+      "key": "GEMI-TEST-0001",
+      "app": "suite",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "hwid": "B4B8DA66D2E6BB19",
+      "time": "2026-12-16 22:36:24",
+      "detail": "Besitzer: TestUser",
+      "notified": false
     }
   ]
 }
