@@ -50,10 +50,11 @@
       "last_seen": "2026-12-16 10:11:08"
     },
     "RKHDE-SXPLU": {
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
-      "note": "Key 9"
+      "note": "Key 9",
+      "last_seen": "2026-12-16 10:11:34"
     },
     "HBTBM-B7K4R": {
       "active": false,
