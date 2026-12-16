@@ -92,6 +92,15 @@
       "banned": false,
       "expires": "",
       "note": "Key 15"
+    },
+    "GEMI-KQI0-XJJD": {
+      "app": "gemini",
+      "active": false,
+      "banned": false,
+      "expires": "2027-01-15 23:59:59",
+      "owner": "User",
+      "hwid": "",
+      "last_seen": ""
     }
   }
 }
