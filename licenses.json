@@ -53,7 +53,7 @@
   },
   "trial": {
     "code": "PROBE5",
-    "enabled": false,
+    "enabled": true,
     "max_uses": 5,
     "users": {}
   },
