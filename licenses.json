@@ -19,6 +19,15 @@
       "hwid": "",
       "pc": "",
       "last_seen": ""
+    },
+    "GEMI-3Y6S-PGXZ": {
+      "app": "gemini",
+      "active": false,
+      "banned": false,
+      "expires": "2026-12-17 23:59:59",
+      "owner": "User",
+      "hwid": "",
+      "last_seen": ""
     }
   },
   "trial": {
