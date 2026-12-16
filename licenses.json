@@ -42,12 +42,13 @@
     },
     "VSCO-G3VQ-4YYP": {
       "app": "vscode",
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "2027-01-15 23:59:59",
       "owner": "User",
-      "hwid": "",
-      "last_seen": ""
+      "hwid": "B4B8DA66D2E6BB19",
+      "last_seen": "2026-12-16 22:30:14",
+      "pc": "DESKTOP-33AQ5NF (Byte)"
     }
   },
   "trial": {
@@ -107,6 +108,17 @@
       "time": "2026-12-16 22:23:33",
       "detail": "Besitzer: *",
       "notified": true
+    },
+    {
+      "id": "65fc8819",
+      "type": "login",
+      "key": "VSCO-G3VQ-4YYP",
+      "app": "suite",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "hwid": "B4B8DA66D2E6BB19",
+      "time": "2026-12-16 22:30:14",
+      "detail": "Besitzer: User",
+      "notified": false
     }
   ]
 }
