@@ -10,16 +10,6 @@
       "pc": "",
       "last_seen": ""
     },
-    "GEMI-3Y6S-PGXZ": {
-      "app": "gemini",
-      "active": false,
-      "banned": false,
-      "expires": "2026-12-17 23:59:59",
-      "owner": "User",
-      "hwid": "B4B8DA66D2E6BB19",
-      "last_seen": "2026-12-16 22:19:45",
-      "pc": "DESKTOP-33AQ5NF (Byte)"
-    },
     "TIBYTE-2XN2-FJLJ": {
       "app": "all",
       "active": false,
