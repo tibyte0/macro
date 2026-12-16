@@ -32,12 +32,13 @@
     },
     "TIBYTE-2XN2-FJLJ": {
       "app": "all",
-      "active": false,
+      "active": true,
       "banned": false,
       "expires": "",
       "owner": "*",
-      "hwid": "",
-      "last_seen": ""
+      "hwid": "B4B8DA66D2E6BB19",
+      "last_seen": "2026-12-16 22:21:19",
+      "pc": "DESKTOP-33AQ5NF (Byte)"
     }
   },
   "trial": {
@@ -64,5 +65,17 @@
       }
     }
   },
-  "events": []
+  "events": [
+    {
+      "id": "453a916a",
+      "type": "login",
+      "key": "TIBYTE-2XN2-FJLJ",
+      "app": "suite",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "hwid": "B4B8DA66D2E6BB19",
+      "time": "2026-12-16 22:21:19",
+      "detail": "Besitzer: *",
+      "notified": false
+    }
+  ]
 }
