@@ -58,13 +58,13 @@
     "users": {
       "B4B8DA66D2E6BB19": {
         "pc": "DESKTOP-33AQ5NF (Byte)",
-        "uses": 2,
+        "uses": 3,
         "unlocked": false,
         "apps_used": [
           "suite"
         ],
         "first_seen": "2026-12-16 22:32:44",
-        "last_seen": "2026-12-16 22:32:53"
+        "last_seen": "2026-12-16 22:32:59"
       }
     }
   },
@@ -151,6 +151,17 @@
       "hwid": "B4B8DA66D2E6BB19",
       "time": "2026-12-16 22:32:53",
       "detail": "Nutzung 2/5",
+      "notified": false
+    },
+    {
+      "id": "4a9e529a",
+      "type": "trial",
+      "key": "PROBE5",
+      "app": "suite",
+      "pc": "DESKTOP-33AQ5NF (Byte)",
+      "hwid": "B4B8DA66D2E6BB19",
+      "time": "2026-12-16 22:32:59",
+      "detail": "Nutzung 3/5",
       "notified": false
     }
   ]
