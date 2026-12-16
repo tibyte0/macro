@@ -33,7 +33,7 @@
     "channels": {
       "login": {
         "channel_id": 1582868593790681238,
-        "ping": ""
+        "ping": "@here"
       },
       "conflict": {
         "channel_id": 0,
