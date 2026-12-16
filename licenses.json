@@ -187,7 +187,7 @@
       "hwid": "B4B8DA66D2E6BB19",
       "time": "2026-12-16 22:36:24",
       "detail": "Besitzer: TestUser",
-      "notified": false
+      "notified": true
     }
   ]
 }
