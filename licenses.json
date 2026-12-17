@@ -9,6 +9,15 @@
       "hwid": "B4B8DA66D2E6BB19",
       "pc": "DESKTOP-33AQ5NF (Byte)",
       "last_seen": "2026-12-16 22:36:38"
+    },
+    "TIBYTE-HPIT-6D4H": {
+      "app": "all",
+      "active": false,
+      "banned": false,
+      "expires": "2027-01-16 23:59:59",
+      "owner": "User",
+      "hwid": "",
+      "last_seen": ""
     }
   },
   "trial": {
