@@ -220,7 +220,7 @@
       "hwid": "10CB8D6DCAAB3C6C",
       "time": "2026-12-17 10:18:01",
       "detail": "Besitzer: User",
-      "notified": false
+      "notified": true
     }
   ]
 }
