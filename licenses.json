@@ -38,13 +38,13 @@
       },
       "10CB8D6DCAAB3C6C": {
         "pc": "bbs1-n212-29 (timluca.kollber)",
-        "uses": 1,
+        "uses": 2,
         "unlocked": false,
         "apps_used": [
           "suite"
         ],
         "first_seen": "2026-12-18 12:01:58",
-        "last_seen": "2026-12-18 12:08:14"
+        "last_seen": "2026-12-18 12:27:00"
       },
       "23A3616164498FB4": {
         "pc": "bbs1-n212-30 (hauke.siewert)",
@@ -274,6 +274,17 @@
       "time": "2026-12-18 12:25:48",
       "detail": "Nutzung 2/5",
       "notified": true
+    },
+    {
+      "id": "dfdc5bdb",
+      "type": "trial",
+      "key": "PROBE5",
+      "app": "suite",
+      "pc": "bbs1-n212-29 (timluca.kollber)",
+      "hwid": "10CB8D6DCAAB3C6C",
+      "time": "2026-12-18 12:27:00",
+      "detail": "Nutzung 2/5",
+      "notified": false
     }
   ]
 }
