@@ -23,7 +23,7 @@
   },
   "trial": {
     "code": "PROBE5",
-    "enabled": false,
+    "enabled": true,
     "max_uses": 5,
     "users": {
       "B4B8DA66D2E6BB19": {
