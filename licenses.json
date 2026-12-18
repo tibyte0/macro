@@ -241,7 +241,7 @@
       "hwid": "10CB8D6DCAAB3C6C",
       "time": "2026-12-18 12:01:58",
       "detail": "Nutzung 1/5",
-      "notified": false
+      "notified": true
     }
   ]
 }
