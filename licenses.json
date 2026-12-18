@@ -35,6 +35,16 @@
         ],
         "first_seen": "2026-12-16 22:32:44",
         "last_seen": "2026-12-16 22:33:12"
+      },
+      "10CB8D6DCAAB3C6C": {
+        "pc": "bbs1-n212-29 (timluca.kollber)",
+        "uses": 1,
+        "unlocked": false,
+        "apps_used": [
+          "suite"
+        ],
+        "first_seen": "2026-12-18 12:01:58",
+        "last_seen": "2026-12-18 12:01:58"
       }
     }
   },
@@ -221,6 +231,17 @@
       "time": "2026-12-17 10:18:01",
       "detail": "Besitzer: User",
       "notified": true
+    },
+    {
+      "id": "e1077431",
+      "type": "trial",
+      "key": "PROBE5",
+      "app": "suite",
+      "pc": "bbs1-n212-29 (timluca.kollber)",
+      "hwid": "10CB8D6DCAAB3C6C",
+      "time": "2026-12-18 12:01:58",
+      "detail": "Nutzung 1/5",
+      "notified": false
     }
   ]
 }
