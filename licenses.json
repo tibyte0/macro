@@ -45,6 +45,16 @@
         ],
         "first_seen": "2026-12-18 12:01:58",
         "last_seen": "2026-12-18 12:01:58"
+      },
+      "23A3616164498FB4": {
+        "pc": "bbs1-n212-30 (hauke.siewert)",
+        "uses": 1,
+        "unlocked": false,
+        "apps_used": [
+          "suite"
+        ],
+        "first_seen": "2026-12-18 12:02:29",
+        "last_seen": "2026-12-18 12:02:29"
       }
     }
   },
@@ -242,6 +252,17 @@
       "time": "2026-12-18 12:01:58",
       "detail": "Nutzung 1/5",
       "notified": true
+    },
+    {
+      "id": "08f6fb5a",
+      "type": "trial",
+      "key": "PROBE5",
+      "app": "suite",
+      "pc": "bbs1-n212-30 (hauke.siewert)",
+      "hwid": "23A3616164498FB4",
+      "time": "2026-12-18 12:02:29",
+      "detail": "Nutzung 1/5",
+      "notified": false
     }
   ]
 }
