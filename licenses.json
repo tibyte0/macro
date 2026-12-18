@@ -262,7 +262,7 @@
       "hwid": "23A3616164498FB4",
       "time": "2026-12-18 12:02:29",
       "detail": "Nutzung 1/5",
-      "notified": false
+      "notified": true
     }
   ]
 }
